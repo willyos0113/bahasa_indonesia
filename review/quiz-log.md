@@ -182,3 +182,22 @@
 - 間違い: 作文4 dia sudah minum. → Mereka sudah minum.(家族連れは複数なので「彼ら」の mereka。dia は1人だけ。sudah と minum は正しい)
 - 復習メモ: ラウンド4で間違えた kita/kami(問1・問2・問5)、kalian(問3)、minum(問4)はすべて正解で解消。問5は店員を含まないので kami で正しい。その場にいない人が1人なら dia、2人以上なら mereka。
 - 次のラウンドに回す単語: mereka/dia
+
+## 2026-12-18 ラウンド6(場面つき作文: 日本語→インドネシア語)
+
+結果: 作文 3/5(2問部分正解)
+
+全5問が場面つき作文。今回は「1人か複数か」と「丁寧さ」で代名詞を選ぶ問題を中心にした。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 友達に、隣の家の子ども3人のことを: 彼らはりんごが好きだよ | meraka suka apel. | Mereka suka apel. | △ |
+| 2 | 友達に、新しい先生1人のことを: 彼女はもうこの手紙を読んだよ | dia sudah membaca surat ini. | Dia sudah membaca surat ini. | ○ |
+| 3 | 取引先の人に丁寧に: あなたはもうこのメニューを読みましたね | kamu membaca menu ini. | Anda sudah membaca menu ini. | △ |
+| 4 | 友達に、自分と弟のことを: 私たちはもう飲んだよ | kami sudah minum. | Kami sudah minum. | ○ |
+| 5 | 友達に: (一緒に)このりんご食べようよ | kita makan apel ini yuk. | Kita makan apel ini yuk. | ○ |
+
+- 間違い: 作文1 meraka suka apel. → Mereka suka apel.(複数なので mereka を選んだのは正しい。つづりは meraka ではなく mereka)
+- 間違い: 作文3 kamu membaca menu ini. → Anda sudah membaca menu ini.(取引先には丁寧な Anda。kamu は友達などに使うくだけた言い方。「もう〜した」の sudah も抜けている)
+- 復習メモ: ラウンド5で間違えた mereka/dia(問1・問2)は使い分けができて解消。kami(問4)と kita(問5)も正しい。丁寧に話す相手の「あなた」は Anda、友達には kamu。「もう〜した」は動詞の前に sudah。
+- 次のラウンドに回す単語: mereka(つづり), Anda/kamu, sudah
