@@ -84,3 +84,25 @@
 - 間違い: なし
 - 復習メモ: ラウンド3で答えられなかった mereka は今回正解で解消。12-17 に追加した単語で、まだ出題していないのは yuk だけ。
 - 次のラウンドに回す単語: なし
+
+## 2026-12-18 ラウンド1(単語: 日本語→インドネシア語 / 作文: 日本語→インドネシア語)
+
+結果: 単語 2/4、作文 0/2(2問とも部分正解)
+
+問1〜4は単語、問5〜6は作文(日本語の文をインドネシア語の文にする。12-18 から始めた新しい形式)。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 〜しようよ(文末の誘い) | (無回答) | yuk | ✗ |
+| 2 | 読む | (無回答) | membaca | ✗ |
+| 3 | 手紙 | surat | surat | ○ |
+| 4 | この/これ | ini | ini | ○ |
+| 5 | 作文: 私たちはこの本を読む(話し相手も含む) | kami … buku ini | Kita membaca buku ini. | △ |
+| 6 | 作文: 彼らはもう食べた | dia makan … | Mereka sudah makan. | △ |
+
+- 間違い: 〜しようよ (無回答) → yuk
+- 間違い: 読む (無回答) → membaca
+- 間違い: 作文5 kami … buku ini → Kita membaca buku ini.(話し相手を含むので kami ではなく kita。動詞 membaca が抜けている。buku ini の語順は正しい)
+- 間違い: 作文6 dia makan … → Mereka sudah makan.(dia は1人。「彼ら」は mereka。「もう」の sudah が抜けている)
+- 復習メモ: kita は話し相手を含む「私たち」(Kita makan yuk.)。mereka は「彼ら」、dia は1人。sudah は動詞の前に置く(sudah makan)。
+- 次のラウンドに回す単語: yuk, membaca, kita, mereka, sudah
