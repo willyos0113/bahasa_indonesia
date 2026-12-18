@@ -106,3 +106,23 @@
 - 間違い: 作文6 dia makan … → Mereka sudah makan.(dia は1人。「彼ら」は mereka。「もう」の sudah が抜けている)
 - 復習メモ: kita は話し相手を含む「私たち」(Kita makan yuk.)。mereka は「彼ら」、dia は1人。sudah は動詞の前に置く(sudah makan)。
 - 次のラウンドに回す単語: yuk, membaca, kita, mereka, sudah
+
+## 2026-12-18 ラウンド2(単語: 日本語→インドネシア語 / 作文: 日本語→インドネシア語)
+
+結果: 単語 4/4、作文 0/2(2問とも部分正解)
+
+問1〜4は単語、問5〜6は作文。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 〜しようよ(文末の誘い) | V + yuk | yuk | ○ |
+| 2 | 読む | membaca | membaca | ○ |
+| 3 | もう〜した | sudah + V | sudah | ○ |
+| 4 | 彼ら | mereka | mereka | ○ |
+| 5 | 作文: 私たち、手紙を読もうよ。(話し相手も含む) | kami membaca surat yuk. | Kita membaca surat yuk. | △ |
+| 6 | 作文: 彼らはもうこの新聞を読んだ。 | mereka sudah membaca koran. | Mereka sudah membaca koran ini. | △ |
+
+- 間違い: 作文5 kami membaca surat yuk. → Kita membaca surat yuk.(話し相手を含むので kami ではなく kita。12-17 ラウンド2、12-18 ラウンド1 と同じ kita/kami の混同)
+- 間違い: 作文6 mereka sudah membaca koran. → Mereka sudah membaca koran ini.(「この」の ini が抜けている)
+- 復習メモ: ラウンド1で間違えた yuk, membaca, mereka, sudah は今回すべて正解で解消。作文の語順(sudah + 動詞、文末の yuk)も正しい。誘いの yuk は話し相手を含むので主語は kita。「この〜」は名詞のあとに ini(koran ini)。
+- 次のラウンドに回す単語: kita/kami, 名詞のあとの ini
