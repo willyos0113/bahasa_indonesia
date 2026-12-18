@@ -126,3 +126,21 @@
 - 間違い: 作文6 mereka sudah membaca koran. → Mereka sudah membaca koran ini.(「この」の ini が抜けている)
 - 復習メモ: ラウンド1で間違えた yuk, membaca, mereka, sudah は今回すべて正解で解消。作文の語順(sudah + 動詞、文末の yuk)も正しい。誘いの yuk は話し相手を含むので主語は kita。「この〜」は名詞のあとに ini(koran ini)。
 - 次のラウンドに回す単語: kita/kami, 名詞のあとの ini
+
+## 2026-12-18 ラウンド3(場面つき作文: 日本語→インドネシア語)
+
+結果: 作文 4/5(1問部分正解)
+
+全5問が場面つき作文(どこで・誰に言うかを示した日本語の文をインドネシア語の文にする)。yiWei の希望で 12-18 から始めた形式。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 昼休み、友達を誘う: 食べようよ | kita makan yuk. | Kita makan yuk. | ○ |
+| 2 | レストランで友達に: このメニューを読んでるよ | aku membaca menu ini. | Aku membaca menu ini. | ○ |
+| 3 | 先生に自分と同僚のことを: 私たちはもう食べました(先生は含まない) | kami sudah makan. | Kami sudah makan. | ○ |
+| 4 | 友達に: 彼らはもうこの手紙を読んだよ | mereka membaca surat ini. | Mereka sudah membaca surat ini. | △ |
+| 5 | 本屋で: 私はこの本が好き | saya suka buku ini. | Saya suka buku ini. | ○ |
+
+- 間違い: 作文4 mereka membaca surat ini. → Mereka sudah membaca surat ini.(「もう〜した」の sudah が抜けている)
+- 復習メモ: ラウンド2で間違えた kita/kami(問1・問3)と名詞のあとの ini(問2・問4・問5)はすべて正解で解消。場面があると kita(相手を含む)と kami(相手を含まない)の使い分けができている。「もう〜した」は動詞の前に sudah(sudah membaca)。
+- 次のラウンドに回す単語: sudah
