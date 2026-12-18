@@ -144,3 +144,23 @@
 - 間違い: 作文4 mereka membaca surat ini. → Mereka sudah membaca surat ini.(「もう〜した」の sudah が抜けている)
 - 復習メモ: ラウンド2で間違えた kita/kami(問1・問3)と名詞のあとの ini(問2・問4・問5)はすべて正解で解消。場面があると kita(相手を含む)と kami(相手を含まない)の使い分けができている。「もう〜した」は動詞の前に sudah(sudah membaca)。
 - 次のラウンドに回す単語: sudah
+
+## 2026-12-18 ラウンド4(場面つき作文: 日本語→インドネシア語)
+
+結果: 作文 2/5(3問部分正解)
+
+全5問が場面つき作文。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 友達の晩ご飯の誘いを断る: 私はもう食べたよ | saya sudah makan. | Saya sudah makan. | ○ |
+| 2 | カフェで友達を誘う: 飲もうよ | kami minus yuk. | Kita minum yuk. | △ |
+| 3 | 友達に自分の家族のことを: 私たちはりんごが好き(友達は含まない) | kita suka apel. | Kami suka apel. | △ |
+| 4 | 友達2人に: あなたたちはもうこのメニューを読んだね | mereka sudah membaca menu ini. | Kalian sudah membaca menu ini. | △ |
+| 5 | 友達に同僚1人のことを: 彼はこの本を読んでるよ | dia membaca buku ini. | Dia membaca buku ini. | ○ |
+
+- 間違い: 作文2 kami minus yuk. → Kita minum yuk.(誘う相手を含むので kami ではなく kita。「飲む」は minum で、minus はつづりの間違い)
+- 間違い: 作文3 kita suka apel. → Kami suka apel.(友達を含まない「私たち」なので kita ではなく kami)
+- 間違い: 作文4 mereka sudah membaca menu ini. → Kalian sudah membaca menu ini.(話している相手の「あなたたち」は kalian。mereka はその場にいない「彼ら」。sudah と ini は正しい)
+- 復習メモ: ラウンド3で間違えた sudah は今回正解で解消(問1・問4)。名詞のあとの ini も正しい。kita/kami の取り違えは 12-17 から数えて4回目で、今回は両方向に逆になった。覚え方: 誘いの yuk はいつも kita とセット(Kita minum yuk.)。相手が2人以上なら kalian、その場にいない人たちなら mereka。問1は友達相手なので Aku sudah makan. でもよい。
+- 次のラウンドに回す単語: kita/kami, kalian/mereka, minum
