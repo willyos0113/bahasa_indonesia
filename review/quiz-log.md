@@ -164,3 +164,21 @@
 - 間違い: 作文4 mereka sudah membaca menu ini. → Kalian sudah membaca menu ini.(話している相手の「あなたたち」は kalian。mereka はその場にいない「彼ら」。sudah と ini は正しい)
 - 復習メモ: ラウンド3で間違えた sudah は今回正解で解消(問1・問4)。名詞のあとの ini も正しい。kita/kami の取り違えは 12-17 から数えて4回目で、今回は両方向に逆になった。覚え方: 誘いの yuk はいつも kita とセット(Kita minum yuk.)。相手が2人以上なら kalian、その場にいない人たちなら mereka。問1は友達相手なので Aku sudah makan. でもよい。
 - 次のラウンドに回す単語: kita/kami, kalian/mereka, minum
+
+## 2026-12-18 ラウンド5(場面つき作文: 日本語→インドネシア語)
+
+結果: 作文 4/5(1問部分正解)
+
+全5問が場面つき作文。今回は「誰に話しているか」で代名詞を選ぶ問題を中心にした。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 同僚とランチから戻り、上司に: 私たちはもう食べました | kami sudah makan. | Kami sudah makan. | ○ |
+| 2 | 同僚に: (一緒に)りんご食べようよ | kita makan apel yuk. | Kita makan apel yuk. | ○ |
+| 3 | 目の前の友達3人に: あなたたちはこの手紙を読んでるね | kalian membaca surat ini. | Kalian membaca surat ini. | ○ |
+| 4 | 友達に、離れた席の家族連れのことを: 彼らはもう飲んだよ | dia sudah minum. | Mereka sudah minum. | △ |
+| 5 | 友達と一緒の時、店員に: 私たちはこのメニューを読んでいます | kami membaca menu ini. | Kami membaca menu ini. | ○ |
+
+- 間違い: 作文4 dia sudah minum. → Mereka sudah minum.(家族連れは複数なので「彼ら」の mereka。dia は1人だけ。sudah と minum は正しい)
+- 復習メモ: ラウンド4で間違えた kita/kami(問1・問2・問5)、kalian(問3)、minum(問4)はすべて正解で解消。問5は店員を含まないので kami で正しい。その場にいない人が1人なら dia、2人以上なら mereka。
+- 次のラウンドに回す単語: mereka/dia
