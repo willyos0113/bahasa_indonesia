@@ -201,3 +201,24 @@
 - 間違い: 作文3 kamu membaca menu ini. → Anda sudah membaca menu ini.(取引先には丁寧な Anda。kamu は友達などに使うくだけた言い方。「もう〜した」の sudah も抜けている)
 - 復習メモ: ラウンド5で間違えた mereka/dia(問1・問2)は使い分けができて解消。kami(問4)と kita(問5)も正しい。丁寧に話す相手の「あなた」は Anda、友達には kamu。「もう〜した」は動詞の前に sudah。
 - 次のラウンドに回す単語: mereka(つづり), Anda/kamu, sudah
+
+## 2026-12-23 ラウンド1(単語: インドネシア語→日本語・日本語→インドネシア語 / 場面つき作文: 日本語→インドネシア語)
+
+結果: 単語 1/2(1問部分正解)、作文 0/3(2問部分正解、1問不正解)
+
+問1〜2は単語(最近入れたあいさつ)、問3〜5は場面つき作文。12-18 ラウンド6の苦手(mereka のつづり、Anda/kamu、sudah)も混ぜた。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | Permisi. の意味 | すみません | すみません(失礼します) | ○ |
+| 2 | 「さようなら」(自分がその場を去るときに言う方) | selamat ???? | Selamat tinggal. | △ |
+| 3 | 昼、お店に入ってきたお客さんに: こんにちは、ようこそ | selamat pagi ????? | Selamat siang, selamat datang. | △ |
+| 4 | 取引先の人に丁寧に: あなたはもうこの本を読みましたね | alian sudah membaca buku ini. | Anda sudah membaca buku ini. | ✗ |
+| 5 | 友達に、向こうにいる学生4人のことを: 彼らはもう食べたよ | mereka makan yup. | Mereka sudah makan. | △ |
+
+- 間違い: 問2 selamat ???? → Selamat tinggal.(去る人が言う「さようなら」。残る人が言うのは Selamat jalan)
+- 間違い: 作文3 selamat pagi ????? → Selamat siang, selamat datang.(pagi は朝、昼は siang。「ようこそ」は selamat datang)
+- 間違い: 作文4 alian sudah membaca buku ini. → Anda sudah membaca buku ini.(取引先1人には丁寧な Anda。kalian は「あなたたち」になる。sudah と buku ini は正しい)
+- 間違い: 作文5 mereka makan yup. → Mereka sudah makan.(「もう〜した」なので sudah が要る。yuk は「〜しようよ」と誘う言葉なので、ここでは使わない)
+- 復習メモ: 12-18 ラウンド6で間違えた mereka のつづりは解消。sudah は問4では入っていたが問5で抜けた。丁寧に話す1人の相手は Anda(友達なら kamu、2人以上なら kalian)。あいさつは時間帯で pagi(朝)/ siang(昼)、別れは去る人が tinggal・見送る人が jalan。
+- 次のラウンドに回す単語: Selamat tinggal/Selamat jalan, Selamat siang, Selamat datang, Anda, sudah, yuk(誘うときだけ)
