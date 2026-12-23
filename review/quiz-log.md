@@ -222,3 +222,23 @@
 - 間違い: 作文5 mereka makan yup. → Mereka sudah makan.(「もう〜した」なので sudah が要る。yuk は「〜しようよ」と誘う言葉なので、ここでは使わない)
 - 復習メモ: 12-18 ラウンド6で間違えた mereka のつづりは解消。sudah は問4では入っていたが問5で抜けた。丁寧に話す1人の相手は Anda(友達なら kamu、2人以上なら kalian)。あいさつは時間帯で pagi(朝)/ siang(昼)、別れは去る人が tinggal・見送る人が jalan。
 - 次のラウンドに回す単語: Selamat tinggal/Selamat jalan, Selamat siang, Selamat datang, Anda, sudah, yuk(誘うときだけ)
+
+## 2026-12-23 ラウンド2(場面つき作文: 日本語→インドネシア語)
+
+結果: 作文 2/5(2問部分正解、1問不正解)
+
+ラウンド1の苦手(別れのあいさつ、siang/datang、Anda、sudah、yuk)をもう一度、全5問場面つき作文で出した。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 友達が先に帰る。見送る側として: さようなら | selamat tinggel. | Selamat jalan. | ✗ |
+| 2 | 自分が先に帰る。残る友達に: さようなら | selamat tinggel. | Selamat tinggal. | △ |
+| 3 | 昼、オフィスに来たお客さんに: こんにちは、ようこそ | selamat siang selamat datang. | Selamat siang, selamat datang. | ○ |
+| 4 | 先生1人に丁寧に: あなたはもうこの手紙を読みましたね | anda sudah membaca surat ini. | Anda sudah membaca surat ini. | ○ |
+| 5 | 友達に: (一緒に)このりんご食べようよ | kita makan apel ini yuh. | Kita makan apel ini yuk. | △ |
+
+- 間違い: 問1 selamat tinggel. → Selamat jalan.(見送る側が言うのは jalan。tinggal は自分が去るときに言う)
+- 間違い: 問2 selamat tinggel. → Selamat tinggal.(選び方は正しい。つづりは tinggel ではなく tinggal)
+- 間違い: 作文5 kita makan apel ini yuh. → Kita makan apel ini yuk.(文の形は正しい。つづりは yuh ではなく yuk)
+- 復習メモ: ラウンド1で間違えた Selamat siang, selamat datang(問3)と Anda・sudah(問4)は解消。覚え方は tinggal ＝「残る」、jalan ＝「道・歩く」。残る人には tinggal(残るあなたに幸あれ)、行く人には jalan(道中ご無事で)を言う。
+- 次のラウンドに回す単語: Selamat jalan/Selamat tinggal(使い分け), tinggal(つづり), yuk(つづり)
