@@ -242,3 +242,55 @@
 - 間違い: 作文5 kita makan apel ini yuh. → Kita makan apel ini yuk.(文の形は正しい。つづりは yuh ではなく yuk)
 - 復習メモ: ラウンド1で間違えた Selamat siang, selamat datang(問3)と Anda・sudah(問4)は解消。覚え方は tinggal ＝「残る」、jalan ＝「道・歩く」。残る人には tinggal(残るあなたに幸あれ)、行く人には jalan(道中ご無事で)を言う。
 - 次のラウンドに回す単語: Selamat jalan/Selamat tinggal(使い分け), tinggal(つづり), yuk(つづり)
+
+## 2026-12-24 あいさつ即答ドリル(音声: 場面→インドネシア語で即答)
+
+結果: 1周目 7/11(1問部分正解、3問不正解→言い直しで正解)、2周目 4/5(1問部分正解)、3周目 8/9(1問不正解→言い直しで正解)
+
+新しい形式。日本語で短い場面だけを聞いて、3秒ほどでインドネシア語のあいさつを声で答える。リポジトリの単語だけを使った。
+
+### 1周目
+
+| # | 場面 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 朝、同僚に | Selamat pagi | Selamat pagi | ○ |
+| 2 | 夜7時、友だちの家で | Selamat | Selamat malam | △ |
+| 3 | 手伝ってもらったお礼 | Terima kasih(ヒント t) | Terima kasih | ○ |
+| 4 | お礼への返事 | Sama-sama(ヒント s) | Sama-sama | ○ |
+| 5 | 店を出る(自分が去る) | 言えず → 言い直しで正解 | Selamat tinggal | ✗ |
+| 6 | 昼、取引先に電話 | Selamat siang | Selamat siang | ○ |
+| 7 | 夕方4時、近所の人に | Selamat malam → 言い直しで正解 | Selamat sore | ✗ |
+| 8 | 夜10時、ホテルで | Selamat malam | Selamat malam | ○ |
+| 9 | 人ごみで通してほしい | 知らず → 言い直しで正解 | Permisi | ✗ |
+| 10 | 肩がぶつかった | Maaf | Maaf | ○ |
+| 11 | 友だちに「またね」 | Sampai jumpa | Sampai jumpa | ○ |
+
+### 2周目(苦手のやり直し)
+
+| # | 場面 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 夕方、大家さんに | Selamat sore | Selamat sore | ○ |
+| 2 | 自分が先に帰る | Selamat tinggal(ディ と発音) | Selamat tinggal | ○ |
+| 3 | 友だちを見送る | Selamat jalan | Selamat jalan | ○ |
+| 4 | エレベーターで降りたい | Permission | Permisi | △ |
+| 5 | 夜9時、コンビニで | Selamat malam | Selamat malam | ○ |
+
+### 3周目(スピード、場面はひとこと)
+
+| # | 場面 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 朝 | Selamat pagi | Selamat pagi | ○ |
+| 2 | 肩がぶつかった | 出ず(ヒント m でも) → 言い直しで正解 | Maaf | ✗ |
+| 3 | お礼を言われた | Sama-sama(日本語を経由) | Sama-sama | ○ |
+| 4 | 昼に電話 | Selamat siang | Selamat siang | ○ |
+| 5 | 人ごみ | Permisi | Permisi | ○ |
+| 6 | 夕方 | Selamat sore | Selamat sore | ○ |
+| 7 | 残る友だちに | Selamat tinggal(ガラ と発音) | Selamat tinggal | ○ |
+| 8 | 見送る | Selamat jalan | Selamat jalan | ○ |
+| 9 | 夜、ホテルで | Selamat malam | Selamat malam | ○ |
+
+- 間違い: 1周目 夕方 Selamat malam → Selamat sore(夕方は sore、夜が malam)
+- 間違い: 2周目 Permission → Permisi(英語に引っぱられた)
+- 間違い: 3周目 肩がぶつかった → Maaf(1周目は言えたが、スピードを上げたら出なかった)
+- 復習メモ: 3周目でほぼ全部即答できた。Sampai jumpa はどちらが去っても使える。去る/残るで変わるのは tinggal と jalan だけ。tinggal の発音は「ティンガル」(ディではなくティ、最後はガラではなくガル)。Maaf と Sama-sama は日本語を通さずに直接出るようにする。
+- 次のラウンドに回す単語: Maaf, Sama-sama(日本語を通さず即答), Permisi, Selamat tinggal(発音)
