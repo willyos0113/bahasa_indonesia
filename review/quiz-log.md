@@ -294,3 +294,22 @@
 - 間違い: 3周目 肩がぶつかった → Maaf(1周目は言えたが、スピードを上げたら出なかった)
 - 復習メモ: 3周目でほぼ全部即答できた。Sampai jumpa はどちらが去っても使える。去る/残るで変わるのは tinggal と jalan だけ。tinggal の発音は「ティンガル」(ディではなくティ、最後はガラではなくガル)。Maaf と Sama-sama は日本語を通さずに直接出るようにする。
 - 次のラウンドに回す単語: Maaf, Sama-sama(日本語を通さず即答), Permisi, Selamat tinggal(発音)
+
+## 2026-12-25 あいさつ即答ドリル(チャット: 場面→インドネシア語で即答)
+
+結果: 1周目 3/5(2問部分正解)
+
+日本語で場面だけを見て、すぐにインドネシア語で打って答える。
+
+| # | 場面 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 人に肩がぶつかった | maaf | Maaf | ○ |
+| 2 | 落とし物を拾ったら Terima kasih と言われた | samasama | Sama-sama | ○ |
+| 3 | 混んだ電車で前の人の横を通り抜けたい | perimisi | Permisi | △ |
+| 4 | 友達の家から帰るとき、家に残る友達に | selamat tinggel | Selamat tinggal | △ |
+| 5 | 自分の家に来た友達が帰るのを見送る | selamat jalan | Selamat jalan | ○ |
+
+- 間違い: 問3 perimisi → Permisi(言葉は正しい。per の後に i は入らない)
+- 間違い: 問4 selamat tinggel → Selamat tinggal(選び方は正しい。つづりは最後が gal)
+- 復習メモ: どれもすぐ出た。12-24 に苦手だった Maaf と Sama-sama も即答できた。jalan と tinggal の使い分けも正解。残るのはつづりだけで、tinggel は 12-23 から続いている。Sama-sama は書くときハイフンを入れる。
+- 次のラウンドに回す単語: Permisi(つづり), tinggal(つづり)
