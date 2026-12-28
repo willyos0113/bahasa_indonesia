@@ -353,3 +353,22 @@
 - 間違い: 問5 いくつ、いくら → 大きい(いくつ・いくらは berapa)
 - 復習メモ: ラウンド1で間違えた tinggal di Taipei と Banyak buku は解消。会話なら Saya は省いてもよい。Permisi のつづりだけが残っている。
 - 次のラウンドに回す単語: Permisi(つづり), Sampai jumpa lagi, besar
+
+## 2026-12-29 ラウンド3(場面つき作文: 日本語→インドネシア語 / 単語: インドネシア語→日本語)
+
+結果: 作文 2/4(1問部分正解、1問不正解)、単語 1/1
+
+ラウンド2の苦手(Permisi のつづり、Sampai jumpa lagi、besar)をもう一度出し、kucing と Selamat sore を入れた。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | バスを降りるとき、通路の人に: すみません | permisi | Permisi. | ○ |
+| 2 | 友達と別れるとき: またね(また会おう) | sampai junpa | Sampai jumpa lagi. | △ |
+| 3 | 本屋で本を指して: これは大きい本です | banyak buku | Ini buku besar. | ✗ |
+| 4 | kucing の意味 | ねこ | ねこ | ○ |
+| 5 | 夕方5時、近所の人に会って: こんにちは(夕方のあいさつ) | selamat sore | Selamat sore. | ○ |
+
+- 間違い: 作文2 sampai junpa → Sampai jumpa lagi.(jumpa は n ではなく m。「また」の lagi が抜けた)
+- 間違い: 作文3 banyak buku → Ini buku besar.(今回は「大きい本」。besar(大きい)は名詞の後ろに置いて buku besar、「これは」は ini)
+- 復習メモ: Permisi は3回続けて perimisi だったが、今回正しく書けた。kucing と Selamat sore も正解。banyak(多い)は名詞の前、besar(大きい)は名詞の後ろに置く。
+- 次のラウンドに回す単語: besar, Sampai jumpa lagi(jumpa のつづり、lagi)
