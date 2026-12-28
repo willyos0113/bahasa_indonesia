@@ -372,3 +372,21 @@
 - 間違い: 作文3 banyak buku → Ini buku besar.(今回は「大きい本」。besar(大きい)は名詞の後ろに置いて buku besar、「これは」は ini)
 - 復習メモ: Permisi は3回続けて perimisi だったが、今回正しく書けた。kucing と Selamat sore も正解。banyak(多い)は名詞の前、besar(大きい)は名詞の後ろに置く。
 - 次のラウンドに回す単語: besar, Sampai jumpa lagi(jumpa のつづり、lagi)
+
+## 2026-12-29 ラウンド4(単語: インドネシア語→日本語 / 場面つき作文: 日本語→インドネシア語)
+
+結果: 単語 2/2、作文 3/3
+
+ラウンド3の苦手(besar、Sampai jumpa lagi)をもう一度出し、punya・kucing・gaun を混ぜた。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | besar の意味 | 大きい | 大きい | ○ |
+| 2 | 週末に遊んだ友達と駅で別れるとき: またね | sampai jumpa lagi | Sampai jumpa lagi. | ○ |
+| 3 | 友達に写真を見せて: 私は猫を飼ってる(猫を持ってる)よ | aku punya kucing | Aku punya kucing. | ○ |
+| 4 | gaun の意味 | ドレス | ドレス | ○ |
+| 5 | 店で服を指して: これは大きいドレスです | ini gaun besar | Ini gaun besar. | ○ |
+
+- 間違い: なし
+- 復習メモ: 全問正解。今日つまずいた Permisi、tinggal、banyak、besar、jumpa が全部直った。友達との会話なので aku が合っている。besar を名詞の後ろに置く形も身についた。
+- 次のラウンドに回す単語: なし
