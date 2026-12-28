@@ -333,3 +333,23 @@
 - 間違い: 作文4 buku banyak → Bukunya banyak.(意味は伝わる。「その本が多い」は Bukunya banyak、「たくさんの本」なら Banyak buku の語順)
 - 復習メモ: susu と menulis は初めての出題で正解。Permisi のつづり(perimisi)は 12-25 から続いている。tinggal は「残る」に加えて「住む」の意味でもう一度確認する。banyak は名詞の前に置くと「たくさんの〜」になる。
 - 次のラウンドに回す単語: Permisi(つづり), tinggal(意味とつづり、di), banyak(語順)
+
+## 2026-12-29 ラウンド2(場面つき作文: 日本語→インドネシア語 / 単語: インドネシア語→日本語)
+
+結果: 作文 2/4(2問部分正解)、単語 0/1(1問不正解)
+
+ラウンド1の苦手(Permisi のつづり、tinggal と di、banyak の語順)をもう一度出し、新しく Sampai jumpa lagi と besar を入れた。-nya は Duolingo に出てくるまで使わないことにしたので、banyak は「Banyak buku」の形で練習する。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | エレベーターを降りるとき、前の人に: すみません | perimisi | Permisi. | △ |
+| 2 | 友達に「どこに住んでるの？」と聞かれて: 台北に住んでるよ | tinggal di taipei | (Saya) tinggal di Taipei. | ○ |
+| 3 | 本屋で友達に: たくさんの本だね！ | banyak buku | Banyak buku! | ○ |
+| 4 | 授業の後、先生に: また会いましょう | selamat tinggal | Sampai jumpa lagi. | △ |
+| 5 | besar の意味 | いくつ、いくら | 大きい | ✗ |
+
+- 間違い: 作文1 perimisi → Permisi.(3回続けて同じつづり。per-mi-si と区切って、per の後はすぐ m)
+- 間違い: 作文4 selamat tinggal → Sampai jumpa lagi.(教室を出る側の別れとしては使える。ただ「また会いましょう」の「また」は lagi)
+- 間違い: 問5 いくつ、いくら → 大きい(いくつ・いくらは berapa)
+- 復習メモ: ラウンド1で間違えた tinggal di Taipei と Banyak buku は解消。会話なら Saya は省いてもよい。Permisi のつづりだけが残っている。
+- 次のラウンドに回す単語: Permisi(つづり), Sampai jumpa lagi, besar
