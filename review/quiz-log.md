@@ -313,3 +313,23 @@
 - 間違い: 問4 selamat tinggel → Selamat tinggal(選び方は正しい。つづりは最後が gal)
 - 復習メモ: どれもすぐ出た。12-24 に苦手だった Maaf と Sama-sama も即答できた。jalan と tinggal の使い分けも正解。残るのはつづりだけで、tinggel は 12-23 から続いている。Sama-sama は書くときハイフンを入れる。
 - 次のラウンドに回す単語: Permisi(つづり), tinggal(つづり)
+
+## 2026-12-29 ラウンド1(単語: インドネシア語→日本語 / 場面つき作文: 日本語→インドネシア語)
+
+結果: 単語 2/2、作文 0/3(2問部分正解、1問不正解)
+
+前回つづりで迷った Permisi と tinggal に、まだ出していない susu・banyak・menulis を混ぜた。
+
+| # | 問題 | yiWei の答え | 正解 | ○/✗ |
+|---|---|---|---|---|
+| 1 | 市場の人ごみで、前の人に: すみません、通ります | perimisi | Permisi. | △ |
+| 2 | 自己紹介で: 私は台北に住んでいます | saya jalan taipei | Saya tinggal di Taipei. | ✗ |
+| 3 | susu の意味 | 牛乳 | 牛乳 | ○ |
+| 4 | 友達の家で、たくさんの本を見て: 本が多いね | buku banyak | Bukunya banyak. | △ |
+| 5 | menulis の意味 | 書く | 書く | ○ |
+
+- 間違い: 作文1 perimisi → Permisi.(言葉は正しい。per の後に i は入らない。12-25 と同じつづり)
+- 間違い: 作文2 saya jalan taipei → Saya tinggal di Taipei.(「住む」は tinggal、jalan は「道・歩く」。場所の前には di(〜に)が要る)
+- 間違い: 作文4 buku banyak → Bukunya banyak.(意味は伝わる。「その本が多い」は Bukunya banyak、「たくさんの本」なら Banyak buku の語順)
+- 復習メモ: susu と menulis は初めての出題で正解。Permisi のつづり(perimisi)は 12-25 から続いている。tinggal は「残る」に加えて「住む」の意味でもう一度確認する。banyak は名詞の前に置くと「たくさんの〜」になる。
+- 次のラウンドに回す単語: Permisi(つづり), tinggal(意味とつづり、di), banyak(語順)
